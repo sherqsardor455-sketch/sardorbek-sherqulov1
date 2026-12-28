@@ -1,16 +1,113 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sardorbek Portfeli - Sherqulov Sardorbek</title>
-    <meta name="description" content="Sherqulov Sardorbek Shoqosim O'g'li - Shaxsiy Portfeli, Menejer, Iqtisodchi va AI mutaxassisi interaktiv resume va portfolio sayti." />
-    <meta property="og:title" content="Sardorbek Portfeli - Sherqulov Sardorbek" />
-    <meta property="og:description" content="Sherqulov Sardorbek Shoqosim O'g'li - Shaxsiy Portfeli, Menejer, Iqtisodchi va AI mutaxassisi interaktiv resume va portfolio sayti." />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
-
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sherqulov Sardorbek — Shaxsiy portfolio</title>
+<meta name="description" content="Sherqulov Sardorbek Shoqosim o‘g‘li — menejer, iqtisodchi, AI mutaxassisi. Portfolio, tajriba, loyihalar va interaktiv ma’lumotlar.">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script><script defer src="motion.js"></script>
+</head>
+<body>
+<a class="skip" href="#hero">Asosiy mazmunga o‘tish</a>
+<header class="header"><div class="wrap nav">
+<a href="#hero" class="brand" aria-label="Sherqulov Sardorbek bosh sahifa"><div class="monogram"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M31 10H17c-6 0-9 3-9 7s3 7 9 7h8c6 0 9 3 9 7S30 39 23 39H9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M33 3H20" stroke="#a4b9ff" stroke-width="4" stroke-linecap="round"/></svg></div><div>SARDORBEK<span>SHERQULOV  /  PORTFOLIO</span></div></a>
+<button id="menu" class="menu-button" aria-controls="links" aria-expanded="false" aria-label="Menyu">☰</button>
+<nav id="links" aria-label="Asosiy menyu"><a href="#hero">Bosh sahifa</a><a href="#about">Men haqimda</a><a href="#resume">Resume</a><a href="#skills">Ko‘nikmalar</a><a href="#projects">Loyihalar</a><a href="#stats">Data Lab</a><a href="#blog">Blog</a><a href="#contact">Aloqa</a></nav>
+<button class="button secondary nav-cv" data-resume><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4" /></svg> Resume</button>
+</div><div class="scroll-progress" id="scroll-progress"></div></header>
+<main>
+<section class="hero" id="hero">
+<div class="hero-grid" aria-hidden="true"></div><div class="hero-glow"></div>
+<div class="wrap hero-layout">
+<div class="hero-content">
+<div class="kicker hero-in"><span class="status-light"></span> SHAXSIY PORTFOLIO <span class="kicker-rule"></span> 2026</div>
+<h1 class="hero-in">Sherqulov<br><span class="name-highlight">Sardorbek<span class="dot">.</span></span></h1>
+<div class="hero-in subname">Shoqosim o‘g‘li</div>
+<div class="hero-in role-line">Menejer <span></span> Iqtisodchi <span></span> AI mutaxassisi</div>
+<p class="hero-in intro">Ma’lumotlar, texnologiya va ijodiy yondashuvni birlashtirib, murakkab masalalar uchun raqamli yechimlar yarataman.</p>
+<div class="hero-actions hero-in"><button class="button primary" data-resume><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg>Resume yuklash</button><a class="button secondary" href="#projects">Loyihalarni ko‘rish</a></div>
+<div class="hero-in socials"><a href="https://t.me/sardorbek_sherqulov" target="_blank" rel="noopener noreferrer">Telegram</a><a href="https://www.instagram.com/sardor1_8" target="_blank" rel="noopener noreferrer">Instagram</a><span class="social-sep"></span><span>Koson, Qashqadaryo</span></div>
+</div>
+<div class="hero-stage" id="motion-stage" aria-label="Sardorbekning suratli uch o‘lchamli kompozitsiyasi">
+<canvas id="orbit-canvas" aria-hidden="true"></canvas>
+<div class="stage-coordinate top-coordinate" aria-hidden="true">X: 0.320<br>Y: 0.640<br>Z: 0.910</div>
+<div class="stage-coordinate bottom-coordinate" aria-hidden="true">SS // CREATIVE SPACE<br>V.2026</div>
+<div class="portrait-float" id="portrait-float">
+<div class="portrait-frame"><img src="assets/portrait.jpg" width="512" height="512" alt="Sherqulov Sardorbek"><div class="portrait-overlay"></div><div class="portrait-caption"><span class="tiny">DATA · TECH · AI</span><strong>SARDORBEK</strong></div></div>
+<div class="floating-card floating-role"><span class="float-icon"><svg viewBox="0 0 24 24"><path d="M5 19v-5h3v5zm6 0V9h3v10zm6 0V4h3v15z"/></svg></span><div><small>YO‘NALISH</small><strong>Data & AI</strong></div></div>
+<div class="floating-card floating-local"><span class="tag-orb"></span><div><small>MANZIL</small><strong>Qashqadaryo</strong></div></div>
+</div>
+<div class="stage-footer"><span>INTERAKTIV 3D SAHNA</span><button id="motion-toggle" class="motion-toggle" aria-pressed="false"><span class="pause-symbol">Ⅱ</span> <span id="motion-label">Harakatni to‘xtatish</span></button></div>
+</div>
+</div>
+<div class="wrap hero-foot"><a href="#about" class="scroll-hint"><span class="scroll-icon"><i></i></span> Pastga o‘ting</a><span>SHAXSIY PORTFOLIO / O‘ZBEKISTON</span></div>
+</section>
+<div class="expertise"><div class="wrap expertise-inner"><span>YO‘NALISHLAR</span><div><i class="mini-icon cyan">▥</i> Statistik tahlil</div><div><i class="mini-icon purple">⌘</i> Web Development</div><div><i class="mini-icon amber">◉</i> Avtomatizatsiya</div><div><i class="mini-icon green">✳</i> Sun’iy intellekt</div></div></div>
+<section id="about" class="section wrap">
+<div class="section-lead reveal"><span class="kicker">MEN HAQIMDA</span><h2>Raqamlar va texnologiya<br><span class="muted-heading">kesishgan nuqtada.</span></h2></div>
+<div class="about-grid">
+<div class="about-feature reveal"><div class="about-graphic about-process">
+<div class="process-heading"><span class="process-kicker">ISH YO‘NALISHIM</span><h3>Ma’lumotdan yechimgacha<span class="dot">.</span></h3></div>
+<div class="process-flow">
+<div class="process-step" style="--tone:#68d4ff;--shade:#294a78;--delay:0s">
+<div class="process-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M9 19h30M9 29h30M19 9v30M29 9v30"/><path class="icon-fill" d="M29 29h9v9h-9z"/></svg></div>
+<strong>Ma’lumot</strong><small>To‘plash</small></div>
+<div class="process-step" style="--tone:#b0a3ff;--shade:#4a3b83;--delay:-1.4s">
+<div class="process-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 10v28h29"/><path d="M15 31l8-10 7 5 9-14"/><circle class="icon-fill" cx="23" cy="21" r="2.7"/><circle class="icon-fill" cx="39" cy="12" r="2.7"/></svg></div>
+<strong>Tahlil</strong><small>Statistika & AI</small></div>
+<div class="process-step" style="--tone:#7be4ce;--shade:#265b65;--delay:-2.8s">
+<div class="process-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="11" width="30" height="26" rx="5"/><path d="M9 18h30M17 27l5 5 10-10"/><path d="M14 14.5h.5m4 0h.5"/></svg></div>
+<strong>Yechim</strong><small>Vizual natija</small></div>
+</div><p>Murakkab raqamlarni tushunarli raqamli yechimlarga aylantirish.</p></div><div class="about-label"><strong>2005.07.16</strong><span>Koson tumanida tug‘ilganman</span></div></div>
+<div class="about-text reveal"><p>Men <strong>Sherqulov Sardorbek Shoqosim o‘g‘li</strong>. 2005-yil 16-iyulda Qashqadaryo viloyati Koson tumanida tug‘ilganman. Hozirda Koson tumanida istiqomat qilaman.</p><p>2026-yil Qarshi davlat texnika universitetini tamomlaganman. 2024–2026-yillarda Qashqadaryo viloyat statistika boshqarmasida ish faoliyatimni olib borganman.</p><div class="about-facts"><div><span>TA’LIM</span><strong>QDTU · Menejment</strong></div><div><span>ASOSIY FOKUS</span><strong>Statistika & AI</strong></div></div><button class="button secondary" data-resume>To‘liq resume</button></div>
+</div>
+</section>
+<section id="resume" class="section resume-section"><div class="wrap">
+<div class="section-header reveal"><div class="section-lead"><span class="kicker">TAJRIBA VA TA’LIM</span><h2>Mening yo‘lim<span class="dot">.</span></h2></div><button class="button secondary" data-resume>Resume prevyusi</button></div>
+<div class="chips reveal" id="resume-filters" aria-label="Resume filtri"><button class="active" data-resume-filter="all" aria-pressed="true">Barchasi</button><button data-resume-filter="edu" aria-pressed="false">Ta’lim</button><button data-resume-filter="work" aria-pressed="false">Ish tajribasi</button></div>
+<div class="timeline">
+<article class="timeline-item reveal" data-resume-type="work"><div class="timeline-date"><span>2024 — 2026</span><small>ISH TAJRIBASI</small></div><div class="milestone work"></div><div class="timeline-card"><span class="tag">DATA ANALYTICS</span><h3>Qashqadaryo viloyat statistika boshqarmasi</h3><p class="subtitle">Ma’lumotlarni tahlil qilish va qayta ishlash bo‘yicha mutaxassis</p><p>Katta hajmdagi ma’lumotlar bilan ishlash, statistik hisobotlar tayyorlash, ma’lumotlar tozaligi va vizualizatsiyasi.</p></div></article>
+<article class="timeline-item reveal" data-resume-type="edu"><div class="timeline-date"><span>2022 — 2026</span><small>TA’LIM</small></div><div class="milestone edu"></div><div class="timeline-card"><span class="tag violet">MENEJMENT</span><h3>Qarshi davlat texnika universiteti</h3><p class="subtitle">Menejment (tarmoqlar va sohalar)</p><p>IT yo‘nalishlari, dasturlash asoslari va ma’lumotlar bazasini boshqarishni o‘rganib, universitetni tamomlaganman.</p></div></article>
+<article class="timeline-item reveal" data-resume-type="work"><div class="timeline-date"><span>2023 — 2024</span><small>ISH TAJRIBASI</small></div><div class="milestone work"></div><div class="timeline-card"><span class="tag">WEB DEVELOPMENT</span><h3>Freelance Web Developer</h3><p class="subtitle">Mahalliy mijozlar uchun veb-saytlar yaratish va optimallashtirish</p><p>Tezkor veb-yechimlar, admin panellar va landing sahifalar yaratish, mijozlar talablariga moslashtirish.</p></div></article>
+<article class="timeline-item reveal" data-resume-type="edu"><div class="timeline-date"><span>2011 — 2022</span><small>TA’LIM</small></div><div class="milestone edu"></div><div class="timeline-card"><span class="tag violet">UMUMIY O‘RTA TA’LIM</span><h3>100-maktab, Koson tumani</h3><p>Matematika va informatika fanlariga chuqur qiziqish; fan olimpiadalarida qatnashganman.</p></div></article>
+</div></div></section>
+<section id="skills" class="section wrap">
+<div class="section-header reveal"><div class="section-lead"><span class="kicker">KOMPETENSIYA</span><h2>Texnik ko‘nikmalar<span class="dot">.</span></h2></div><p>Texnologiya, tahlil va jamoaviy ish.</p></div>
+<div class="skills-grid">
+<div class="skill-panel reveal"><div class="panel-title"><span class="tag">TEXNOLOGIYALAR</span><span>O‘z-o‘zini baholash</span></div>
+<div class="skill-row"><div><strong>Python / Data Analysis</strong><span>90%</span></div><div class="skill-track"><i style="--score:90%;--color:#6f94ff"></i></div></div>
+<div class="skill-row"><div><strong>HTML5 / CSS3 / Tailwind</strong><span>95%</span></div><div class="skill-track"><i style="--score:95%;--color:#a28cff"></i></div></div>
+<div class="skill-row"><div><strong>JavaScript / React</strong><span>85%</span></div><div class="skill-track"><i style="--score:85%;--color:#59d6ee"></i></div></div>
+<div class="skill-row"><div><strong>SQL / Database Management</strong><span>80%</span></div><div class="skill-track"><i style="--score:80%;--color:#e7b9ff"></i></div></div>
+</div><div class="soft-grid">
+<article class="soft reveal"><span class="soft-icon">◫</span><h3>Jamoada ishlash</h3><p>Yuqori darajadagi muloqot va samarali hamkorlik.</p></article>
+<article class="soft reveal"><span class="soft-icon">⌘</span><h3>Muammolar yechimi</h3><p>Texnik va tahliliy masalalarga kreativ, tizimli yondashuv.</p></article>
+<article class="soft reveal"><span class="soft-icon">◷</span><h3>Vaqt boshqaruvi</h3><p>Topshiriqlarni belgilangan muddatda yakunlash.</p></article>
+<article class="soft reveal"><span class="soft-icon">◎</span><h3>Tillar</h3><p>O‘zbek (ona tili), rus va ingliz tillarida muloqot.</p></article>
+</div>
+</div></section>
+<section id="projects" class="section projects-section"><div class="wrap">
+<div class="section-header reveal"><div class="section-lead"><span class="kicker">PORTFOLIO</span><h2>Tanlangan loyihalar<span class="dot">.</span></h2></div><p>Ma’lumot, web texnologiyalari va avtomatizatsiya.</p></div>
+<div class="project-toolbar reveal"><div class="chips" id="project-filters" aria-label="Loyihalar filtri"><button class="active" data-project-filter="all" aria-pressed="true">Barchasi</button><button data-project-filter="data" aria-pressed="false">Data Analytics</button><button data-project-filter="web" aria-pressed="false">Web Development</button><button data-project-filter="automation" aria-pressed="false">Automation</button></div><div class="carousel-controls"><button id="prev" aria-label="Oldingi loyiha">‹</button><button id="next" aria-label="Keyingi loyiha">›</button></div></div>
+<div class="projects" id="project-list">
+<article class="project-card reveal" data-project-type="data"><div class="project-image"><img src="assets/analytics.jpg" alt="Statistik tahlil platformasi tasviri" width="512" height="279" loading="lazy"><span class="project-type">DATA ANALYTICS</span></div><div class="project-body"><h3>Statistik tahlil platformasi</h3><p>Hududiy ko‘rsatkichlar, trendlar va vizual hisobotlar.</p><div class="project-tools"><span>Python</span><span>SQL</span><span>Power BI</span></div><button class="project-open" data-project="data">Loyiha tafsilotlari <span>＋</span></button></div></article>
+<article class="project-card reveal" data-project-type="web"><div class="project-image"><img src="assets/ecommerce.jpg" alt="E-commerce platformasi tasviri" width="512" height="279" loading="lazy"><span class="project-type">WEB DEVELOPMENT</span></div><div class="project-body"><h3>E-Commerce Portfolio</h3><p>Premium UX, interaktiv animatsiya va qulay qidiruv.</p><div class="project-tools"><span>React</span><span>Vite</span><span>Express</span></div><button class="project-open" data-project="web">Loyiha tafsilotlari <span>＋</span></button></div></article>
+<article class="project-card reveal" data-project-type="automation"><div class="project-image"><img src="assets/bot.jpg" alt="Python bot tizimi tasviri" width="512" height="279" loading="lazy"><span class="project-type">AUTOMATION</span></div><div class="project-body"><h3>Python Bot Tizimi</h3><p>Kundalik statistik hisobotlar uchun Telegram bot.</p><div class="project-tools"><span>Aiogram</span><span>PostgreSQL</span><span>Docker</span></div><button class="project-open" data-project="automation">Loyiha tafsilotlari <span>＋</span></button></div></article>
+<article class="project-card reveal" data-project-type="data"><div class="project-image data-race"><div class="race-art"><i></i><i></i><i></i><i></i><i></i><div class="race-year">2026</div></div><span class="project-type">DATA VISUALIZATION</span></div><div class="project-body"><h3>Bar Chart Race Studio Pro</h3><p>Animatsion diagrammalar uchun ishlab chiqilayotgan konsepsiya.</p><div class="project-tools"><span>Data</span><span>Motion</span><span>Design</span></div><button class="project-open" data-project="race">Loyiha tafsilotlari <span>＋</span></button></div></article>
+</div></div></section>
+<section id="stats" class="section wrap">
+<div class="section-header reveal"><div class="section-lead"><span class="kicker">DATA LAB</span><h2>Raqamlar harakatda<span class="dot">.</span></h2></div><p>Yilni tanlang yoki o‘z CSV faylingizni yuklab, grafikni jonli sinab ko‘ring.</p></div>
+<div class="dashboard reveal"><div class="dash-top"><div><span class="tag" id="data-tag">NAMUNAVIY MA’LUMOT</span><h3 id="chart-title">Hududlar bo‘yicha ko‘rsatkichlar</h3></div><div class="dash-controls"><label for="year">Yil<select id="year"></select></label><label for="order">Tartib<select id="order"><option value="desc">Kamayish</option><option value="asc">O‘sish</option><option value="name">Nomi</option></select></label><label class="upload">CSV yuklash<input type="file" id="csv" accept=".csv,text/csv"></label></div></div>
+<div class="metrics"><div><span>Jami qiymat</span><strong id="total">—</strong></div><div><span>Eng katta qiymat</span><strong id="leader">—</strong><small id="bestname">—</small></div><div><span>Hududlar</span><strong id="count">—</strong></div></div>
+<div class="graph" id="graph" aria-label="Hududlar kesimidagi gorizontal diagramma"></div><div class="dash-foot"><p id="data-note" role="status">Demo qiymatlar real rasmiy statistikani aks ettirmaydi. CSV ustunlari: year, region, value.</p><div><button class="text-btn" id="download">CSV namuna</button><button class="text-btn" id="reset">Tiklash</button></div></div></div>
+</section>
+<section id="blog" class="section blog-section"><div class="wrap"><div class="section-header reveal"><div class="section-lead"><span class="kicker">BLOG</span><h2>Fikrlar va maqolalar<span class="dot">.</span></h2></div><p>Statistika, dizayn va texnologiyaga oid maqola namunalari.</p></div>
+<div class="chips reveal" id="blog-filters"><button class="active" data-filter="all">Barchasi</button><button data-filter="stat">Statistika</button><button data-filter="design">Dizayn</button><button data-filter="tech">Texnologiya</button></div>
+<div class="blog-grid"><article class="blog-card reveal" data-type="stat"><span class="blog-symbol">▥</span><span class="tag">STATISTIKA · NAMUNA</span><h3>Raqamlar hikoyani qanday aytadi?</h3><p>Ma’lumotni kontekst va to‘g‘ri taqqoslash orqali tushunarli qilish.</p><button class="project-open" data-article="stat">O‘qish <span>＋</span></button></article><article class="blog-card reveal" data-type="design"><span class="blog-symbol purple">◈</span><span class="tag violet">DIZAYN · NAMUNA</span><h3>Infografika uchun uch asosiy tamoyil</h3><p>Vizual ierarxiya, ranglar va o‘qilishi oson tipografiya.</p><button class="project-open" data-article="design">O‘qish <span>＋</span></button></article><article class="blog-card reveal" data-type="tech"><span class="blog-symbol amber">⌘</span><span class="tag">TEXNOLOGIYA · NAMUNA</span><h3>AI vositalari bilan ijodiy ishlash</h3><p>Vazifani aniq belgilash, natijani tekshirish va takomillashtirish.</p><button class="project-open" data-article="tech">O‘qish <span>＋</span></button></article></div></div></section>
+<section id="contact" class="section wrap"><div class="contact-panel reveal"><div class="contact-left"><span class="kicker">BOG‘LANISH</span><h2>Yangi g‘oyalarni<br><span>birga yaratamiz.</span></h2><p>Sizga ma’lumotlar tahlili yoki veb-sayt kerakmi? Men bilan bog‘laning.</p><div class="contact-links"><a href="tel:+998914554323"><small>TELEFON</small><strong>+998 91 455 43 23</strong></a><a href="mailto:sherqsardor455@gmail.com"><small>EMAIL</small><strong>sherqsardor455@gmail.com</strong></a><div><small>MANZIL</small><strong>Koson tumani, Qashqadaryo</strong></div></div><div class="socials"><a href="https://t.me/sardorbek_sherqulov" target="_blank" rel="noopener noreferrer">Telegram</a><a href="https://www.instagram.com/sardor1_8" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
+<form id="contact-form" class="contact-form"><h3>Xabar yozing</h3><label>To‘liq ismingiz<input required name="name" autocomplete="name" placeholder="Ismingiz"></label><label>Email manzilingiz<input type="email" required name="email" autocomplete="email" placeholder="name@example.com"></label><label>Xabaringiz<textarea required name="message" rows="5" placeholder="Loyihangiz haqida qisqacha..."></textarea></label><button type="submit" class="button primary">Email orqali xabar tayyorlash</button><p id="form-note" role="status">Tugma email ilovangizda tayyor xabar ochadi. Xabar siz yubormaguningizcha jo‘natilmaydi.</p></form></div></section>
+</main>
+<footer class="wrap footer"><a href="#hero" class="brand"><span class="monogram small-mono">SS</span>Sherqulov Sardorbek</a><span>© 2026 Sherqulov Sardorbek. Barcha huquqlar himoyalangan.</span><a href="#hero" class="text-btn">Yuqoriga qaytish</a></footer>
+<dialog id="article-dialog" class="detail-dialog"><div class="dialog-top"><span class="tag">BLOG / MAQOLA NAMUNASI</span><form method="dialog"><button class="close" aria-label="Yopish">×</button></form></div><h2 id="article-title"></h2><div id="article-body"></div></dialog>
+<dialog id="project-dialog" class="detail-dialog"><div class="dialog-top"><span class="tag" id="project-category"></span><form method="dialog"><button class="close" aria-label="Yopish">×</button></form></div><img id="detail-image" alt="" hidden><h2 id="project-title"></h2><p id="project-description"></p><div id="project-technologies" class="project-tools"></div><p class="detail-note">Asl portfelda demo va manba uchun umumiy GitHub havolasi mavjud edi; aniq loyiha havolasi hali berilmagan.</p></dialog>
+<dialog id="resume-dialog" class="resume-dialog"><div class="dialog-top"><span class="tag">RESUME PREVYUSI</span><div class="dialog-actions"><button class="button primary" id="print-resume">Chop etish / PDF</button><form method="dialog"><button class="close" aria-label="Yopish">×</button></form></div></div><div id="printable-cv"><header><h1>Sherqulov Sardorbek Shoqosim o‘g‘li</h1><p>Menejer · Iqtisodchi · AI mutaxassisi</p><small>+998 91 455 43 23 · sherqsardor455@gmail.com · Koson, Qashqadaryo</small></header><section><h2>Qisqacha ma’lumot</h2><p>2005-yil 16-iyulda Koson tumanida tug‘ilganman. 2026-yil Qarshi davlat texnika universitetini tamomlaganman. 2024–2026-yillarda Qashqadaryo viloyat statistika boshqarmasida ishlaganman.</p></section><section><h2>Ta’lim</h2><h3>Qarshi davlat texnika universiteti · 2022–2026</h3><p>Menejment (tarmoqlar va sohalar)</p><h3>100-maktab, Koson · 2011–2022</h3><p>Umumiy o‘rta ta’lim</p></section><section><h2>Ish tajribasi</h2><h3>Qashqadaryo viloyat statistika boshqarmasi · 2024–2026</h3><p>Ma’lumotlarni tahlil qilish va qayta ishlash bo‘yicha mutaxassis. Statistika, hisobotlar va vizualizatsiya.</p><h3>Freelance Web Developer · 2023–2024</h3><p>Mahalliy mijozlar uchun veb-saytlar, admin panellar va landing sahifalar.</p></section><section><h2>Texnik ko‘nikmalar</h2><p>Python / Data Analysis · 90%<br>HTML5 / CSS3 / Tailwind · 95%<br>JavaScript / React · 85%<br>SQL / Database Management · 80%</p></section><section><h2>Shaxsiy sifatlar</h2><p>Jamoada ishlash, muammolar yechimi, vaqt boshqaruvi. O‘zbek, rus va ingliz tillari.</p></section></div></dialog>
+</body></html>
